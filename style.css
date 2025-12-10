@@ -1,0 +1,58 @@
+/* ===== 1. Групові селектори (h1, h2, span — червоний текст) ===== */
+h1, h2, span {
+    color: red;
+}
+
+.Zavdannya {
+    text-align: center;
+    color: green;
+   
+
+}
+
+/* ===== 2. Контекстний селектор (p всередині div → жирний) ===== */
+div p {
+    font-weight: 600;
+}
+
+/* ===== 3. Селектор прямого нащадка (span тільки у ul > li → жирний) ===== */
+ul li > span {
+    font-weight: 600;
+}
+
+/* ===== 4. Селектор правого сусідства (Li2, Li3, Li4 → прибрати маркери) ===== */
+ol li + li {
+    list-style: none;
+}
+
+/* Заголовок4 → синій (aqua), через h3 ~ h4 */
+h3 ~ h4 {
+    color: aqua;
+}
+
+/* ===== 5. Блоки block1–block4 ===== */
+
+/* Стиль для всіх блоків */
+.block {
+    width: 150px;
+    height: 150px;
+    background-color: cyan;
+    margin: 10px 0;
+    text-align: center;
+    line-height: 150px;
+    font-weight: 600;
+}
+
+/* 5.1 Стиль по id */
+#block1 {
+    background-color: lime;
+}
+
+#block2 {
+    border-radius: 50px;
+}
+
+/* 5.2 block3 & block4 мають клас block_border */
+.block_border {
+    border: 4px solid blue;
+}
